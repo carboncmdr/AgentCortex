@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/Version-v1.0.2-brightgreen)](./VERSION)
-[![GitHub Issues](https://img.shields.io/github/issues/xhqing/AgentCortex)](https://github.com/xhqing/AgentCortex/issues)
+[![GitHub Issues](https://img.shields.io/github/issues/carboncmdr/AgentCortex)](https://github.com/carboncmdr/AgentCortex/issues)
 
 [English](./README.md)
 
@@ -146,8 +146,8 @@ MIT 是一种宽松软件许可证，允许自由使用、修改、分发和商�
 
 详见 [LICENSE.md](./LICENSE.md) 文件。
 
-**版权所有 (c) 2026 xhqing and contributors**
+**版权所有 (c) 2026 carboncmdr and contributors**
 
 **署名方式**：若你引用、在本项目基础上改进或重新分发本项目，请保留上述版权声明并注明来源。
 
-**项目地址**：<https://github.com/xhqing/AgentCortex>
+**项目地址**：<https://github.com/carboncmdr/AgentCortex>
