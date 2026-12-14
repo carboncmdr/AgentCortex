@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/Version-v1.0.2-brightgreen)](./VERSION)
-[![GitHub Issues](https://img.shields.io/github/issues/xhqing/AgentCortex)](https://github.com/xhqing/AgentCortex/issues)
+[![GitHub Issues](https://img.shields.io/github/issues/carboncmdr/AgentCortex)](https://github.com/carboncmdr/AgentCortex/issues)
 
 [简体中文](./README_cn.md)
 
@@ -146,8 +146,8 @@ MIT is a permissive software license that allows free use, modification, distrib
 
 See the [LICENSE.md](./LICENSE.md) file for details.
 
-**Copyright (c) 2026 xhqing and contributors**
+**Copyright (c) 2026 carboncmdr and contributors**
 
 **Attribution**: If you reference, build upon, or redistribute this project, please retain the above copyright notice and indicate the source.
 
-**Project URL**: <https://github.com/xhqing/AgentCortex>
+**Project URL**: <https://github.com/carboncmdr/AgentCortex>
